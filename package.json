@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "axios": "^1.7.2",
+    "element-plus": "^2.7.6",
+    "vue-router": "^4.4.0"
+  },
+  "devDependencies": {
+    "unplugin-auto-import": "^0.17.6",
+    "unplugin-vue-components": "^0.27.0"
+  }
+}

@@ -1,0 +1,29 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+
+# 模型文件
+*.pt
+*.pth
+
+# Docker
+storage/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
